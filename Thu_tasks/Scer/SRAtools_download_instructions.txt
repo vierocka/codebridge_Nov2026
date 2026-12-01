@@ -1,0 +1,25 @@
+### SRAtools
+
+prefetch SRR32918129
+fasterq-dump SRR32918129 --threads 8 --progress
+
+gzip SRR32918129.fastq
+fastq-dump -N 1 -X 10000 --gzip SRR32918129
+
+
+# SRAtools
+# Trimmomatic (cutadapt)
+# fastqc
+# Trimmomatic (cutadapt)
+# STAR aligner
+# minimap2
+# Salmon (kallisto)
+# featureCount (also in python and R, pckg. SVA)
+
+# wgsim
+
+
+# Conbination:
+STAR + featureCounts (SVA)
+For AI:
+ See gtf and fasta from Silene vulgaris. Use STAR aligner (STAR in PATH) and prepare reference (fasta), aligned paired fastq files onto the reference (SS = sample, root = tissue, Cu / wt = conditions: copper / wild-type, _s1/s2/s3= replicates, 1=1st set of reads, 2=2nd set of reads). Get SAM files with all reads (unmapped as well). use featureCount to count ONLY uniquely mapped reads and prepare one count files (keep transcript ID and concatenate the count columns = the last one).

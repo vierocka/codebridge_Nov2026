@@ -1,0 +1,13 @@
+Contig20300
+comp173364_c1_seq2
+comp160529_c0_seq1
+comp151190_c0_seq1
+comp173549_c2_seq2
+Contig3177
+comp182861_c6_seq1
+comp186296_c13_seq31
+Contig26024
+Contig25079
+Contig25619
+comp184435_c0_seq1
+Contig13873

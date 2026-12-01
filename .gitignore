@@ -1,0 +1,33 @@
+# ---- Large data: NOT in git (download/regenerate, see README "Data to download") ----
+*.fastq
+*.fastq.gz
+*.fq.gz
+*.bam
+*.bai
+*.sra
+Thu_tasks/Scer/ONT/reads/
+
+# ---- Environments, caches ----
+.venv/
+venv/
+__pycache__/
+.ipynb_checkpoints/
+.Rhistory
+.RData
+.Rproj.user/
+*_STARtmp/
+
+# ---- OS / editor ----
+.DS_Store
+*~
+*.swp
+
+# ---- Credentials: never commit ----
+.env
+.env.*
+.Renviron
+*.key
+*.pem
+id_rsa*
+id_ed25519*
+credentials*.json

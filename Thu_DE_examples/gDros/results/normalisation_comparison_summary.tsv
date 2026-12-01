@@ -1,0 +1,4 @@
+method	PC1_var_pct	PC2_var_pct	median_baseMean_percentile	n_FDR005	n_higher_in_M	overlap_logCPM	overlap_VST	overlap_SF	top_GO_terms
+log2(CPM+1)	76.1	12.5	53.05	49	45	50	41	4	insemination | tricarboxylic acid cycle
+VST	69.6	16.6	59.25	47	40	41	50	5	lipid catabolic process | mitochondrial electron transport, cytochrome c to oxygen | insemination
+size factors	94.7	3.6	99.2	36	9	4	5	50	fatty acid elongation, saturated fatty acid | fatty acid elongation, monounsaturated fatty acid | fatty acid elongation, polyunsaturated fatty acid | insulin receptor signaling pathway | cuticle development

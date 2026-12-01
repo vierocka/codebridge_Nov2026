@@ -1,0 +1,10 @@
+https://bioconductor.org/packages/proBatch
+https://rdrr.io/bioc/proBatch/f
+
+
+1.) Experimental design - learn it, understand it
+2.) Do we need to filter data? How?
+3.) Compare different combinations: normalization-BE removal method
+4.) show clustering before/after
+5.) compare results 
+

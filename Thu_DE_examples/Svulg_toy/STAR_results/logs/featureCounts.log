@@ -1,0 +1,86 @@
+
+        ==========     _____ _    _ ____  _____  ______          _____  
+        =====         / ____| |  | |  _ \|  __ \|  ____|   /\   |  __ \ 
+          =====      | (___ | |  | | |_) | |__) | |__     /  \  | |  | |
+            ====      \___ \| |  | |  _ <|  _  /|  __|   / /\ \ | |  | |
+              ====    ____) | |__| | |_) | | \ \| |____ / ____ \| |__| |
+        ==========   |_____/ \____/|____/|_|  \_\______/_/    \_\_____/
+	  v2.0.6
+
+//========================== featureCounts setting ===========================\\
+||                                                                            ||
+||             Input files : 6 SAM files                                      ||
+||                                                                            ||
+||                           SS_root_Cu_s1.sam                                ||
+||                           SS_root_Cu_s2.sam                                ||
+||                           SS_root_Cu_s3.sam                                ||
+||                           SS_root_wt_s1.sam                                ||
+||                           SS_root_wt_s2.sam                                ||
+||                           SS_root_wt_s3.sam                                ||
+||                                                                            ||
+||             Output file : featureCounts_raw.txt                            ||
+||                 Summary : featureCounts_raw.txt.summary                    ||
+||              Paired-end : yes                                              ||
+||        Count read pairs : yes                                              ||
+||              Annotation : SV_toy.tab.SAF (SAF)                             ||
+||      Dir for temp files : Svulg_toy/STAR_results/co ... ||
+||                                                                            ||
+||                 Threads : 8                                                ||
+||                   Level : meta-feature level                               ||
+||      Multimapping reads : not counted                                      ||
+|| Multi-overlapping reads : not counted                                      ||
+||   Min overlapping bases : 1                                                ||
+||                                                                            ||
+\\============================================================================//
+
+//================================= Running ==================================\\
+||                                                                            ||
+|| Load annotation file SV_toy.tab.SAF ...                                    ||
+||    Features : 13                                                           ||
+||    Meta-features : 13                                                      ||
+||    Chromosomes/contigs : 13                                                ||
+||                                                                            ||
+|| Process SAM file SS_root_Cu_s1.sam...                                      ||
+||    Paired-end reads are included.                                          ||
+||    Total alignments : 7644                                                 ||
+||    Successfully assigned alignments : 5429 (71.0%)                         ||
+||    Running time : 0.00 minutes                                             ||
+||                                                                            ||
+|| Process SAM file SS_root_Cu_s2.sam...                                      ||
+||    Paired-end reads are included.                                          ||
+||    Total alignments : 3323                                                 ||
+||    Successfully assigned alignments : 2360 (71.0%)                         ||
+||    Running time : 0.00 minutes                                             ||
+||                                                                            ||
+|| Process SAM file SS_root_Cu_s3.sam...                                      ||
+||    Paired-end reads are included.                                          ||
+||    Total alignments : 3727                                                 ||
+||    Successfully assigned alignments : 2845 (76.3%)                         ||
+||    Running time : 0.00 minutes                                             ||
+||                                                                            ||
+|| Process SAM file SS_root_wt_s1.sam...                                      ||
+||    Paired-end reads are included.                                          ||
+||    Total alignments : 4740                                                 ||
+||    Successfully assigned alignments : 4216 (88.9%)                         ||
+||    Running time : 0.00 minutes                                             ||
+||                                                                            ||
+|| Process SAM file SS_root_wt_s2.sam...                                      ||
+||    Paired-end reads are included.                                          ||
+||    Total alignments : 3522                                                 ||
+||    Successfully assigned alignments : 3002 (85.2%)                         ||
+||    Running time : 0.00 minutes                                             ||
+||                                                                            ||
+|| Process SAM file SS_root_wt_s3.sam...                                      ||
+||    Paired-end reads are included.                                          ||
+||    Total alignments : 1807                                                 ||
+||    Successfully assigned alignments : 1294 (71.6%)                         ||
+||    Running time : 0.00 minutes                                             ||
+||                                                                            ||
+|| Write the final count table.                                               ||
+|| Write the read assignment summary.                                         ||
+||                                                                            ||
+|| Summary of counting results can be found in file "Svul  ||
+|| g_toy/STAR_results/counts/featureCounts_raw.txt.summary"                   ||
+||                                                                            ||
+\\============================================================================//
+

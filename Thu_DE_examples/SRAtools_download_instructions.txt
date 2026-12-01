@@ -1,0 +1,56 @@
+###############################################################################
+###  SRA Toolkit – how to download runs, samples and whole projects (FASTQ)  ###
+###############################################################################
+
+# Install (one option):  conda install -c bioconda sra-tools entrez-direct
+# Docs: https://github.com/ncbi/sra-tools/wiki
+
+# ---------------------------------------------------------------------------
+# 0. Know the accession levels (NCBI)
+# ---------------------------------------------------------------------------
+#   PRJNA...  BioProject  = the whole project           e.g. PRJNA1035025
+#   SRP...    SRA study   = the same project inside SRA
+#   SAMN...   BioSample   = one biological sample
+#   SRX...    experiment  = one library of a sample
+#   SRR...    run         = one sequencing run -> this is what you download
+# A project contains samples, a sample contains runs. You always download RUNS.
+
+# ---------------------------------------------------------------------------
+# 1. One run (example: ONT run SRR32918129)
+# ---------------------------------------------------------------------------
+prefetch SRR32918129                                  # download the .sra file
+fasterq-dump SRR32918129 --threads 8 --progress       # convert to FASTQ
+gzip SRR32918129.fastq                                # compress (saves ~50 %)
+
+# Paired-end runs give two files: SRRxxx_1.fastq and SRRxxx_2.fastq
+# (fasterq-dump splits them automatically, i.e. --split-3 is the default).
+
+# ---------------------------------------------------------------------------
+# 2. Only the first 10,000 reads (fast tests, small laptops)
+# ---------------------------------------------------------------------------
+fastq-dump -N 1 -X 10000 --gzip SRR32918129           # reads 1..10000
+fastq-dump -N 1 -X 10000 --split-files --gzip SRRxxx  # paired-end: _1 and _2
+# Note: the first reads of a run are not a random sample (often from the flow-cell
+# edge, lower quality). It is fine for learning, but not for final results.
+
+# ---------------------------------------------------------------------------
+# 3. A whole project (example: PRJNA1035025)
+# ---------------------------------------------------------------------------
+# a) Web: https://www.ncbi.nlm.nih.gov/Traces/study/?acc=PRJNA1035025
+#    (SRA Run Selector) -> read the metadata (library layout, strategy, platform)
+#    -> download the "Accession List" (SRR_Acc_List.txt) and the "Metadata" table.
+# b) Terminal (Entrez Direct):
+esearch -db sra -query PRJNA1035025 | efetch -format runinfo > PRJNA1035025_runinfo.csv
+cut -d, -f1 PRJNA1035025_runinfo.csv | grep '^SRR' > SRR_Acc_List.txt
+# c) Download all runs:
+prefetch --option-file SRR_Acc_List.txt
+while read r; do fasterq-dump "$r" --threads 8 --progress; done < SRR_Acc_List.txt
+
+# ---------------------------------------------------------------------------
+# 4. Before you analyse: check in the metadata (runinfo / Run Selector)
+# ---------------------------------------------------------------------------
+#   LibraryLayout     PAIRED or SINGLE      -> featureCounts -p ?
+#   LibraryStrategy   RNA-Seq, WGS, ...
+#   Platform          ILLUMINA or OXFORD_NANOPORE -> STAR or minimap2 ?
+#   avgLength, spots  read length and number of reads
+#   Strandedness is usually NOT in SRA -> read the paper / methods section.

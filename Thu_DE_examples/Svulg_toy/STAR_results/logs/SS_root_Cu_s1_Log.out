@@ -1,0 +1,118 @@
+STAR version=2.7.11b
+STAR compilation time,server,dir=2024-01-25T16:12:02-05:00 :/home/dobin/data/STAR/STARcode/STAR.master/source
+STAR git: On branch master ; commit a72e5fa27331108f524211d667949dc5ff4072e8 ; diff files: CHANGES.md README.md doc/STARmanual.pdf extras/doc-latex/STARmanual.tex extras/doc-latex/parametersDefault.tex extras/docker/Dockerfile source/VERSION 
+##### Command Line:
+SW/STAR-master/bin/Linux_x86_64/STAR --runThreadN 8 --genomeDir Svulg_toy/STAR_results/index --readFilesIn Svulg_toy/SS_fastq/SS_root_Cu_s1_1.fq Svulg_toy/SS_fastq/SS_root_Cu_s1_2.fq --alignIntronMax 1 --outSAMtype SAM --outSAMunmapped Within KeepPairs --outSAMattributes Standard --outFileNamePrefix Svulg_toy/STAR_results/sam/SS_root_Cu_s1_
+##### Initial USER parameters from Command Line:
+outFileNamePrefix                 Svulg_toy/STAR_results/sam/SS_root_Cu_s1_
+###### All USER parameters from Command Line:
+runThreadN                    8     ~RE-DEFINED
+genomeDir                     Svulg_toy/STAR_results/index     ~RE-DEFINED
+readFilesIn                   Svulg_toy/SS_fastq/SS_root_Cu_s1_1.fq   Svulg_toy/SS_fastq/SS_root_Cu_s1_2.fq        ~RE-DEFINED
+alignIntronMax                1     ~RE-DEFINED
+outSAMtype                    SAM        ~RE-DEFINED
+outSAMunmapped                Within   KeepPairs        ~RE-DEFINED
+outSAMattributes              Standard        ~RE-DEFINED
+outFileNamePrefix             Svulg_toy/STAR_results/sam/SS_root_Cu_s1_     ~RE-DEFINED
+##### Finished reading parameters from all sources
+
+##### Final user re-defined parameters-----------------:
+runThreadN                        8
+genomeDir                         Svulg_toy/STAR_results/index
+readFilesIn                       Svulg_toy/SS_fastq/SS_root_Cu_s1_1.fq   Svulg_toy/SS_fastq/SS_root_Cu_s1_2.fq   
+outFileNamePrefix                 Svulg_toy/STAR_results/sam/SS_root_Cu_s1_
+outSAMtype                        SAM   
+outSAMattributes                  Standard   
+outSAMunmapped                    Within   KeepPairs   
+alignIntronMax                    1
+
+-------------------------------
+##### Final effective command line:
+SW/STAR-master/bin/Linux_x86_64/STAR   --runThreadN 8   --genomeDir Svulg_toy/STAR_results/index   --readFilesIn Svulg_toy/SS_fastq/SS_root_Cu_s1_1.fq   Svulg_toy/SS_fastq/SS_root_Cu_s1_2.fq      --outFileNamePrefix Svulg_toy/STAR_results/sam/SS_root_Cu_s1_   --outSAMtype SAM      --outSAMattributes Standard      --outSAMunmapped Within   KeepPairs      --alignIntronMax 1
+----------------------------------------
+
+Number of fastq files for each mate = 1
+ParametersSolo: --soloCellFilterType CellRanger2.2 filtering parameters:  3000 0.99 10
+Finished loading and checking parameters
+Reading genome generation parameters:
+### SW/STAR-master/bin/Linux_x86_64/STAR   --runMode genomeGenerate      --runThreadN 8   --genomeDir Svulg_toy/STAR_results/index   --genomeFastaFiles Svulg_toy/SileneVulgaris_SS_root_example.fa      --genomeSAindexNbases 6   --genomeChrBinNbits 10   --outFileNamePrefix Svulg_toy/STAR_results/logs/index_
+### GstrandBit=32
+versionGenome                 2.7.4a     ~RE-DEFINED
+genomeType                    Full     ~RE-DEFINED
+genomeFastaFiles              Svulg_toy/SileneVulgaris_SS_root_example.fa        ~RE-DEFINED
+genomeSAindexNbases           6     ~RE-DEFINED
+genomeChrBinNbits             10     ~RE-DEFINED
+genomeSAsparseD               1     ~RE-DEFINED
+genomeTransformType           None     ~RE-DEFINED
+genomeTransformVCF            -     ~RE-DEFINED
+sjdbOverhang                  0     ~RE-DEFINED
+sjdbFileChrStartEnd           -        ~RE-DEFINED
+sjdbGTFfile                   -     ~RE-DEFINED
+sjdbGTFchrPrefix              -     ~RE-DEFINED
+sjdbGTFfeatureExon            exon     ~RE-DEFINED
+sjdbGTFtagExonParentTranscripttranscript_id     ~RE-DEFINED
+sjdbGTFtagExonParentGene      gene_id     ~RE-DEFINED
+sjdbInsertSave                Basic     ~RE-DEFINED
+genomeFileSizes               23552   141854        ~RE-DEFINED
+Genome version is compatible with current STAR
+Number of real (reference) chromosomes= 13
+1	Contig20300	1201	0
+2	comp173364_c1_seq2	741	2048
+3	comp160529_c0_seq1	910	3072
+4	comp151190_c0_seq1	603	4096
+5	comp173549_c2_seq2	1031	5120
+6	Contig3177	1167	7168
+7	comp182861_c6_seq1	872	9216
+8	comp186296_c13_seq31	3110	10240
+9	Contig26024	3012	14336
+10	Contig25079	2008	17408
+11	Contig25619	625	19456
+12	comp184435_c0_seq1	363	20480
+13	Contig13873	1551	21504
+Started loading the genome: Thu Nov 26 09:53:02 2026
+
+Genome: size given as a parameter = 23552
+SA: size given as a parameter = 141854
+SAindex: size given as a parameter = 1
+Read from SAindex: pGe.gSAindexNbases=6  nSAi=5460
+nGenome=23552;  nSAbyte=141854
+GstrandBit=32   SA number of indices=34388
+Shared memory is not used for genomes. Allocated a private copy of the genome.
+Genome file size: 23552 bytes; state: good=1 eof=0 fail=0 bad=0
+Loading Genome ... done! state: good=1 eof=0 fail=0 bad=0; loaded 23552 bytes
+SA file size: 141854 bytes; state: good=1 eof=0 fail=0 bad=0
+Loading SA ... done! state: good=1 eof=0 fail=0 bad=0; loaded 141854 bytes
+Loading SAindex ... done: 23955 bytes
+Finished loading the genome: Thu Nov 26 09:53:02 2026
+
+To accommodate alignIntronMax=1 redefined winBinNbits=8
+To accommodate alignIntronMax=1 and alignMatesGapMax=0, redefined winFlankNbins=1 and winAnchorDistNbins=2
+Created thread # 1
+Created thread # 2
+Created thread # 3
+Created thread # 4
+Created thread # 5
+Created thread # 6
+Created thread # 7
+Thread #1 end of input stream, nextChar=-1
+Completed: thread #2
+Completed: thread #3
+Completed: thread #4
+Completed: thread #5
+Completed: thread #0
+Completed: thread #6
+Completed: thread #7
+Completed: thread #1
+Joined thread # 1
+Joined thread # 2
+Joined thread # 3
+Joined thread # 4
+Joined thread # 5
+Joined thread # 6
+Joined thread # 7
+Nov 26 09:53:02 ..... finished mapping
+RAM after mapping:
+VmPeak:	 1470328 kB; VmSize:	 1380204 kB; VmHWM:	  810048 kB; VmRSS:	  810048 kB; 
+RAM after freeing genome index memory:
+VmPeak:	 1470328 kB; VmSize:	 1380064 kB; VmHWM:	  809908 kB; VmRSS:	  809908 kB; 
+ALL DONE!

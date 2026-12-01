@@ -1,0 +1,13 @@
+{
+	"n_targets": 19437,
+	"n_bootstraps": 100,
+	"n_processed": 41246839,
+	"n_pseudoaligned": 24282677,
+	"n_unique": 22541644,
+	"p_pseudoaligned": 58.9,
+	"p_unique": 54.7,
+	"kallisto_version": "0.50.1",
+	"index_version": 13,
+	"start_time": "Mon Mar 16 12:57:52 2026",
+	"call": "kallisto quant -i MANE/MANE.GRCh38.v1.5.ensembl_rna.kallisto.idx -o MANE/SRR3644141_HCC116_mane_kallisto_quant -b 100 -t 24 SRR3644141_1.fastq SRR3644141_2.fastq"
+}

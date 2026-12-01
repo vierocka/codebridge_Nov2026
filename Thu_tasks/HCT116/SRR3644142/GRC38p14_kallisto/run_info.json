@@ -1,0 +1,13 @@
+{
+	"n_targets": 93088,
+	"n_bootstraps": 100,
+	"n_processed": 41859596,
+	"n_pseudoaligned": 15689393,
+	"n_unique": 6741513,
+	"p_pseudoaligned": 37.5,
+	"p_unique": 16.1,
+	"kallisto_version": "0.50.1",
+	"index_version": 13,
+	"start_time": "Tue Mar 17 13:18:31 2026",
+	"call": "kallisto quant -i GRCh38.p14/kallisto_index_GRCh38p14.idx -o GRCh38.p14/SRR3644142_HCT116_GRCh38p14_kallisto_quant -b 100 -t 24 SRR3644142_1.fastq SRR3644142_2.fastq"
+}

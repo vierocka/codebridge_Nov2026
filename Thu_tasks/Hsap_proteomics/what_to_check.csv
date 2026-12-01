@@ -1,0 +1,8 @@
+Property,RNA-seq,Proteomics
+Raw quantitative variable,Integer counts,Continuous intensities
+Zero or missing value,Often sampling-related,Frequently detection-limit-related
+Standard transformation,"VST, rlog, logCPM","Log2, VSN"
+Normalization,"DESeq2, TMM","Median, VSN, reference scaling"
+Batch correction,"ComBat, ComBat-seq","ComBat, limma, LOESS"
+Differential analysis,Negative binomial models,Linear or probabilistic abundance models
+Technical missingness,Generally less prominent,Often substantial and batch-dependent

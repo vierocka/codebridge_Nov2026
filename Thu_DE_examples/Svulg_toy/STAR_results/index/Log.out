@@ -1,0 +1,94 @@
+STAR version=2.7.11b
+STAR compilation time,server,dir=2024-01-25T16:12:02-05:00 :/home/dobin/data/STAR/STARcode/STAR.master/source
+STAR git: On branch master ; commit a72e5fa27331108f524211d667949dc5ff4072e8 ; diff files: CHANGES.md README.md doc/STARmanual.pdf extras/doc-latex/STARmanual.tex extras/doc-latex/parametersDefault.tex extras/docker/Dockerfile source/VERSION 
+##### Command Line:
+SW/STAR-master/bin/Linux_x86_64/STAR --runMode genomeGenerate --runThreadN 8 --genomeDir Svulg_toy/STAR_results/index --genomeFastaFiles Svulg_toy/SileneVulgaris_SS_root_example.fa --genomeSAindexNbases 6 --genomeChrBinNbits 10 --outFileNamePrefix Svulg_toy/STAR_results/logs/index_
+##### Initial USER parameters from Command Line:
+outFileNamePrefix                 Svulg_toy/STAR_results/logs/index_
+###### All USER parameters from Command Line:
+runMode                       genomeGenerate        ~RE-DEFINED
+runThreadN                    8     ~RE-DEFINED
+genomeDir                     Svulg_toy/STAR_results/index     ~RE-DEFINED
+genomeFastaFiles              Svulg_toy/SileneVulgaris_SS_root_example.fa        ~RE-DEFINED
+genomeSAindexNbases           6     ~RE-DEFINED
+genomeChrBinNbits             10     ~RE-DEFINED
+outFileNamePrefix             Svulg_toy/STAR_results/logs/index_     ~RE-DEFINED
+##### Finished reading parameters from all sources
+
+##### Final user re-defined parameters-----------------:
+runMode                           genomeGenerate   
+runThreadN                        8
+genomeDir                         Svulg_toy/STAR_results/index
+genomeFastaFiles                  Svulg_toy/SileneVulgaris_SS_root_example.fa   
+genomeSAindexNbases               6
+genomeChrBinNbits                 10
+outFileNamePrefix                 Svulg_toy/STAR_results/logs/index_
+
+-------------------------------
+##### Final effective command line:
+SW/STAR-master/bin/Linux_x86_64/STAR   --runMode genomeGenerate      --runThreadN 8   --genomeDir Svulg_toy/STAR_results/index   --genomeFastaFiles Svulg_toy/SileneVulgaris_SS_root_example.fa      --genomeSAindexNbases 6   --genomeChrBinNbits 10   --outFileNamePrefix Svulg_toy/STAR_results/logs/index_
+----------------------------------------
+
+Number of fastq files for each mate = 1
+ParametersSolo: --soloCellFilterType CellRanger2.2 filtering parameters:  3000 0.99 10
+Finished loading and checking parameters
+--genomeDir directory exists and will be overwritten: Svulg_toy/STAR_results/index/
+Nov 26 09:53:02 ... starting to generate Genome files
+Svulg_toy/SileneVulgaris_SS_root_example.fa : chr # 0  "Contig20300" chrStart: 0
+Svulg_toy/SileneVulgaris_SS_root_example.fa : chr # 1  "comp173364_c1_seq2" chrStart: 2048
+Svulg_toy/SileneVulgaris_SS_root_example.fa : chr # 2  "comp160529_c0_seq1" chrStart: 3072
+Svulg_toy/SileneVulgaris_SS_root_example.fa : chr # 3  "comp151190_c0_seq1" chrStart: 4096
+Svulg_toy/SileneVulgaris_SS_root_example.fa : chr # 4  "comp173549_c2_seq2" chrStart: 5120
+Svulg_toy/SileneVulgaris_SS_root_example.fa : chr # 5  "Contig3177" chrStart: 7168
+Svulg_toy/SileneVulgaris_SS_root_example.fa : chr # 6  "comp182861_c6_seq1" chrStart: 9216
+Svulg_toy/SileneVulgaris_SS_root_example.fa : chr # 7  "comp186296_c13_seq31" chrStart: 10240
+Svulg_toy/SileneVulgaris_SS_root_example.fa : chr # 8  "Contig26024" chrStart: 14336
+Svulg_toy/SileneVulgaris_SS_root_example.fa : chr # 9  "Contig25079" chrStart: 17408
+Svulg_toy/SileneVulgaris_SS_root_example.fa : chr # 10  "Contig25619" chrStart: 19456
+Svulg_toy/SileneVulgaris_SS_root_example.fa : chr # 11  "comp184435_c0_seq1" chrStart: 20480
+Svulg_toy/SileneVulgaris_SS_root_example.fa : chr # 12  "Contig13873" chrStart: 21504
+Chromosome sequence lengths: 
+Contig20300	1201
+comp173364_c1_seq2	741
+comp160529_c0_seq1	910
+comp151190_c0_seq1	603
+comp173549_c2_seq2	1031
+Contig3177	1167
+comp182861_c6_seq1	872
+comp186296_c13_seq31	3110
+Contig26024	3012
+Contig25079	2008
+Contig25619	625
+comp184435_c0_seq1	363
+Contig13873	1551
+Genome sequence total length = 17194
+Genome size with padding = 23552
+Estimated genome size with padding and SJs: total=genome+SJ=201023552 = 23552 + 201000000
+GstrandBit=32
+Number of SA indices: 34388
+Nov 26 09:53:02 ... starting to sort Suffix Array. This may take a long time...
+Number of chunks: 8;   chunks size limit: 39296 bytes
+Nov 26 09:53:02 ... sorting Suffix Array chunks and saving them to disk...
+Writing 5136 bytes into Svulg_toy/STAR_results/index//SA_7 ; empty space on disk = 117957492736 bytes ... done
+Writing 38944 bytes into Svulg_toy/STAR_results/index//SA_2 ; empty space on disk = 117957484544 bytes ... done
+Writing 38480 bytes into Svulg_toy/STAR_results/index//SA_0 ; empty space on disk = 117957443584 bytes ... done
+Writing 38896 bytes into Svulg_toy/STAR_results/index//SA_3 ; empty space on disk = 117957402624 bytes ...Writing 37544 bytes into Svulg_toy/STAR_results/index//SA_4 ; empty space on disk = 117957402624 bytes ... done
+ done
+Writing 38024 bytes into Svulg_toy/STAR_results/index//SA_6 ; empty space on disk = 117957320704 bytes ...Writing 38784 bytes into Svulg_toy/STAR_results/index//SA_5 ; empty space on disk = 117957287936 bytes ... done
+ done
+Writing 39296 bytes into Svulg_toy/STAR_results/index//SA_1 ; empty space on disk = 117957238784 bytes ... done
+Nov 26 09:53:02 ... loading chunks from disk, packing SA...
+Nov 26 09:53:02 ... finished generating suffix array
+Nov 26 09:53:02 ... generating Suffix Array index
+Nov 26 09:53:02 ... completed Suffix Array index
+Nov 26 09:53:02 ... writing Genome to disk ...
+Writing 23552 bytes into Svulg_toy/STAR_results/index//Genome ; empty space on disk = 117957488640 bytes ... done
+SA size in bytes: 141854
+Nov 26 09:53:02 ... writing Suffix Array to disk ...
+Writing 141854 bytes into Svulg_toy/STAR_results/index//SA ; empty space on disk = 117957464064 bytes ... done
+Nov 26 09:53:02 ... writing SAindex to disk
+Writing 8 bytes into Svulg_toy/STAR_results/index//SAindex ; empty space on disk = 117957320704 bytes ... done
+Writing 56 bytes into Svulg_toy/STAR_results/index//SAindex ; empty space on disk = 117957320704 bytes ... done
+Writing 23891 bytes into Svulg_toy/STAR_results/index//SAindex ; empty space on disk = 117957320704 bytes ... done
+Nov 26 09:53:02 ..... finished successfully
+DONE: Genome generation, EXITING

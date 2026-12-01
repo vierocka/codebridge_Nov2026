@@ -1,0 +1,7 @@
+set	n_genes	median_baseMean	pct_FDR005	n_GO_terms_p001	top_GO_terms
+noShrink_FDR0.05	1078	672	100	13	proton transmembrane transport | tricarboxylic acid cycle | proteolysis | mitochondrial electron transport, NADH to ubiquinone | positive regulation of transcription by RNA polymerase I
+noShrink_FDR0.05_LFC1	714	353	100	16	proteolysis | tricarboxylic acid cycle | regulation of neuromuscular synaptic transmission | lipid catabolic process | generation of precursor metabolites and energy
+noShrink_LFC2_only	400	117	82.5	21	flagellated sperm motility | insemination | lipid catabolic process | piRNA-mediated gene silencing by mRNA destabilization | tricarboxylic acid cycle
+apeglm_FDR0.05	1078	672	100	13	proton transmembrane transport | tricarboxylic acid cycle | proteolysis | mitochondrial electron transport, NADH to ubiquinone | positive regulation of transcription by RNA polymerase I
+apeglm_FDR0.05_LFC1	602	354	100	16	lipid catabolic process | proteolysis | innate immune response | flagellated sperm motility | glycolytic process
+apeglm_LFC2_only	240	152	100	9	lipid catabolic process | flagellated sperm motility | insemination | cilium organization | sexual reproduction

@@ -1,0 +1,58 @@
+Objective	Dataset
+1.) Test ambient RNA correction	GSM8586895
+https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM8586895
+# GSM8586895 — Mouse skin
+# 10x Chromium 5′ · Cell Ranger v7.1 · GSE280067
+2.) Understand H5 structure	GSM3892582
+# Small dataset for learning and pipeline testing, 5.8 MB
+# Limitation: This is a filtered matrix, so empty droplets are not available for ambient RNA estimation using SoupX or CellBender.
+# in R: library(Seurat)
+# in python: scanpy
+3.) Learn Seurat and Scanpy	GSM3892582
+4.) Test mitochondrial filtering	GSE334376
+5.) Compare healthy skin and scars	GSE181316 
+# Direder et al., Matrix Biology (2022), 455 MB, 8 samples
+# https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE181316
+6.) Replicated normal skin versus keloid comparison	GSE282885
+
+How do different filtering cut-offs impact the final tissue composition (proportions of annotated cell types)?
+
+2.) Understand H5 structure	GSM3892582
+-----------------------------------
+
+# Install the required Python packages
+conda create -n scrna python=3.12 -y
+conda activate scrna
+pip install scanpy h5py scipy pandas numpy matplotlib seaborn
+
+# download the dataset
+wget https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM3892nnn/GSM3892582/suppl/GSM3892582_SKIN_HV5_filtered_gene_bc_matrices_h5.h5
+# verify the download (expected MD5: 9540bff6d383f119895eda1018c5c61d)
+md5sum GSM3892582_SKIN_HV5_filtered_gene_bc_matrices_h5.h5
+
+# investigate the structure
+h5ls -r GSM3892582_SKIN_HV5_filtered_gene_bc_matrices_h5.h5
+
+# Scanpy uses cells as rows and genes as columns.
+# check QC and markers
+# set up filtering cut-offs and compare them to see potential damage
+
+### BIG jupyter NOTEBOOK
+Section	Analysis
+1	Package installation and automatic dataset download
+2	HDF5 structure inspection and matrix loading
+3	Mitochondrial, ribosomal, keratin and collagen gene identification
+4	Cell-level and gene-level QC metrics
+5	Violin plots, histograms and scatter plots
+6	Cell and gene sparsity analysis
+7	Mitochondrial filtering and adaptive MAD thresholds
+8	Ribosomal protein fraction and outlier detection
+9	Doublet detection using Scrublet (or /and scikit)
+10	Filtering report and cell retention statistics
+11	Normalization and compositional bias assessment
+12	Highly variable genes, PCA, Leiden clustering and UMAP
+13	Export of QC tables, figures and H5AD files
+14	Scientific references
+
+
+

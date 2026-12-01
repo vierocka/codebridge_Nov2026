@@ -1,0 +1,19 @@
+### SW/STAR-master/bin/Linux_x86_64/STAR   --runMode genomeGenerate      --runThreadN 8   --genomeDir Svulg_toy/STAR_results/index   --genomeFastaFiles Svulg_toy/SileneVulgaris_SS_root_example.fa      --genomeSAindexNbases 6   --genomeChrBinNbits 10   --outFileNamePrefix Svulg_toy/STAR_results/logs/index_
+### GstrandBit 32
+versionGenome	2.7.4a
+genomeType	Full
+genomeFastaFiles	Svulg_toy/SileneVulgaris_SS_root_example.fa 
+genomeSAindexNbases	6
+genomeChrBinNbits	10
+genomeSAsparseD	1
+genomeTransformType	None
+genomeTransformVCF	-
+sjdbOverhang	0
+sjdbFileChrStartEnd	- 
+sjdbGTFfile	-
+sjdbGTFchrPrefix	-
+sjdbGTFfeatureExon	exon
+sjdbGTFtagExonParentTranscript	transcript_id
+sjdbGTFtagExonParentGene	gene_id
+sjdbInsertSave	Basic
+genomeFileSizes	23552 141854

@@ -1,0 +1,15 @@
+# Program:featureCounts v2.0.6; Command:"featureCounts" "-F" "SAF" "-a" "Svulg_toy/STAR_results/counts/SV_toy.tab.SAF" "-p" "--countReadPairs" "-Q" "255" "-s" "0" "-T" "8" "-o" "Svulg_toy/STAR_results/counts/featureCounts_raw.txt" "Svulg_toy/STAR_results/sam/SS_root_Cu_s1.sam" "Svulg_toy/STAR_results/sam/SS_root_Cu_s2.sam" "Svulg_toy/STAR_results/sam/SS_root_Cu_s3.sam" "Svulg_toy/STAR_results/sam/SS_root_wt_s1.sam" "Svulg_toy/STAR_results/sam/SS_root_wt_s2.sam" "Svulg_toy/STAR_results/sam/SS_root_wt_s3.sam" 
+Geneid	Chr	Start	End	Strand	Length	Svulg_toy/STAR_results/sam/SS_root_Cu_s1.sam	Svulg_toy/STAR_results/sam/SS_root_Cu_s2.sam	Svulg_toy/STAR_results/sam/SS_root_Cu_s3.sam	Svulg_toy/STAR_results/sam/SS_root_wt_s1.sam	Svulg_toy/STAR_results/sam/SS_root_wt_s2.sam	Svulg_toy/STAR_results/sam/SS_root_wt_s3.sam
+Contig20300	Contig20300	1	1201	+	1201	0	0	2	407	158	195
+comp173364_c1_seq2	comp173364_c1_seq2	1	741	+	741	7	3	38	1916	711	522
+comp160529_c0_seq1	comp160529_c0_seq1	1	910	+	910	0	0	1	180	65	20
+comp151190_c0_seq1	comp151190_c0_seq1	1	603	+	603	0	0	4	223	64	72
+comp173549_c2_seq2	comp173549_c2_seq2	1	1031	+	1031	211	76	65	2	1	0
+Contig3177	Contig3177	1	1167	+	1167	1563	394	292	11	4	2
+comp182861_c6_seq1	comp182861_c6_seq1	1	872	+	872	1913	597	424	13	6	3
+comp186296_c13_seq31	comp186296_c13_seq31	1	3110	+	3110	55	11	87	47	31	35
+Contig26024	Contig26024	1	3012	+	3012	515	89	314	438	200	87
+Contig25079	Contig25079	1	2008	+	2008	430	913	707	227	1252	143
+Contig25619	Contig25619	1	625	+	625	28	3	16	27	8	2
+comp184435_c0_seq1	comp184435_c0_seq1	1	363	+	363	125	44	131	125	73	36
+Contig13873	Contig13873	1	1551	+	1551	582	230	764	600	429	177
